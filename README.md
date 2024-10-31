@@ -2,11 +2,62 @@
 
 
 
-## Getting started
+## Project Brief
+Investigating the Background Behind News Stories
+Summary
+Given a news story, this project aims to develop a system that retrieves related articles providing important context or background information. The motivation is to help readers better understand or learn more about the story based on the most relevant alternative sources available.
+Description
+The primary goal of this project is to develop a search system that helps users contextualise news articles while they read them. Many popular news websites link to related articles in a sidebar, at the end of an article, or within the text itself. These links provide additional context and background information about the main article. This project will focus on a specific case of linking: recommending articles that a user should read next to improve their understanding by providing deeper context, based on the article currently being read (the "query" article). The project will make use of the popular Apache Lucene search library, evaluating different methods for this background linking task. Additionally, there is potential for developing a web interface to support the evaluation process.
+Objectives
+Core Objectives
+Data preprocessing 
+Indexing with Lucene
+Initial search experiments with standard retrieval models in Lucene
+Evaluation of standard retrieval models
+Query expansion experiments
+Comparative analysis of different retrieval models and different query expansion models
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+Advanced Objectives
+More complex query expansion methods using relevance feedback
+Resources
+Tools & Libraries
+Apache Lucene (either 5.3 or 8.11) - https://lucene.apache.org/
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+
+Reading Materials
+Fundamentals of IR and Apache Lucene
+https://drive.google.com/file/d/10xwTb1ZBCrIQoeb8FhAbPBYv4-NaXXH2/view?usp=sharing
+Papers
+Overview papers for 2018, ‘19 and ‘20
+https://drive.google.com/drive/folders/1e7ul5njNueIzaslWTUWNC1X9PppQRr56?usp=sharing
+They didn’t publish any overview paper in 2021. However, you can find all the working notes (i.e. all the groups participated in the task in that year) in the link below by searching with the keyword “news”.
+https://dblp.org/db/conf/trec/trec2021.html
+
+Datasets
+TREC News: Background Linking Task - http://trec-news.org
+Corpus + topics (or queries) + relevance judgements (or ground truth) - 
+https://drive.google.com/file/d/1l-RS6ZCwbnPSo7CxyQ5Q6SCMkXGrXDd3/view?usp=sharing
+Look into ./data for the collection which is in JSON format.
+./topics contains all the queries by year (211 queries in total).
+./qrels has that relevance judgements by year 
+(scores: 0=non-relevant, >0=relevant)
+Documents are manually judged by NIST assessors on the following scale: 
+0. The linked document provides little or no useful background information. 
+2. The linked document provides some useful background or contextual information that would help the user understand the broader story context of the query article. 
+4. The document provides a significantly useful background .
+8. The document provides essential useful background 
+16. The document MUST appear in an explainer box or list of context links, otherwise critical context is missing.
+Others?
+
+Project Infrastructure
+CS Gitlab - https://csgitlab.ucd.ie
+Overleaf - https://www.overleaf.com
+Netbeans IDE - https://netbeans.apache.org/
+
+
+
+
+
 
 ## Add your files
 
