@@ -1,0 +1,34 @@
+# === General ===
+.DS_Store
+*.log
+*.bak
+Thumbs.db
+ehthumbs.db
+Icon?
+
+# === Python ===
+/Python/__pycache__/
+/Python/*.pyc
+/Python/*.pyo
+/Python/*.pyd
+/Python/.ipynb_checkpoints/
+/Python/.conda/
+/Python/*.model
+/Python/*.npy
+/Python/*.tsv
+/Python/*.csv
+/Python/*.jl
+
+# === Java ===
+/Java/target/
+/Java/.classpath
+/Java/.project
+/Java/.settings/
+/Java/*.iml
+
+# Ignore everything in Java except the below
+/Java/*
+!/Java/src/
+!/Java/pom.xml
+!/Java/expandedTopics/
+!/Java/expanded_retrieval_results/
