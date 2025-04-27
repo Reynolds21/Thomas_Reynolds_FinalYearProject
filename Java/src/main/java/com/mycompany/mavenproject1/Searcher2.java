@@ -25,6 +25,7 @@ public class Searcher2 {
             runModel(indexDir, queryFile, "bm25", new BM25Similarity());
             runModel(indexDir, queryFile, "lmdir", new LMDirichletSimilarity(2000));
             runModel(indexDir, queryFile, "lmjm", new LMJelinekMercerSimilarity(0.1f));
+            runModel(indexDir, queryFile, "tfidf", new ClassicSimilarity());
             System.out.println("Retrieval complete. All result files generated.");
         } catch (Exception e) {
             e.printStackTrace();

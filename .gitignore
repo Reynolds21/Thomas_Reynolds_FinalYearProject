@@ -1,4 +1,4 @@
-# === General ===
+# general
 .DS_Store
 *.log
 *.bak
@@ -6,7 +6,7 @@ Thumbs.db
 ehthumbs.db
 Icon?
 
-# === Python ===
+# python 
 /Python/__pycache__/
 /Python/*.pyc
 /Python/*.pyo
@@ -19,16 +19,18 @@ Icon?
 /Python/*.csv
 /Python/*.jl
 
-# === Java ===
+# java 
 /Java/target/
 /Java/.classpath
 /Java/.project
 /Java/.settings/
 /Java/*.iml
 
-# Ignore everything in Java except the below
+# ignore everything in java except the below
 /Java/*
 !/Java/src/
 !/Java/pom.xml
 !/Java/expandedTopics/
-!/Java/expanded_retrieval_results/
+!/Java/expanded_retrieval_resulsts/
+
+
