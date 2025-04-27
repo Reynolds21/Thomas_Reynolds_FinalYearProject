@@ -52,7 +52,6 @@ public class Searcher2 {
             String queryId = parts[0];
             String queryText = parts[2];
 
-            // Parse without escaping so Lucene respects boosts (e.g. term^2.0)
             Query query = parser.parse(queryText);
             TopDocs results = searcher.search(query, 1000);
 
