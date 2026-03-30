@@ -22,7 +22,7 @@ public class Indexer {
     }
 
     public static void indexTSV() throws Exception {
-        // Set up Lucene components with EnglishAnalyzer for better preprocessing
+        // Set up Lucene with EnglishAnalyzer for better preprocessing
         FSDirectory dir = FSDirectory.open(Paths.get(INDEX_DIR));
         EnglishAnalyzer analyzer = new EnglishAnalyzer();
         IndexWriterConfig config = new IndexWriterConfig(analyzer);
